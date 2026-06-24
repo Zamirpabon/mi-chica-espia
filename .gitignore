@@ -1,0 +1,7 @@
+# Carpeta de fotos originales sin usar (no se publican en la web)
+img/NICO/
+
+# Basura del sistema
+Thumbs.db
+desktop.ini
+.DS_Store
